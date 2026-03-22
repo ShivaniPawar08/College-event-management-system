@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Users - CEMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>👤 Manage Users</h1>
+
+<div id="usersList">
+    <!-- Sample users -->
+    <div class="user-item">
+        <p>John Doe • Student</p>
+        <button onclick="deleteUser(this)">Delete</button>
+    </div>
+
+    <div class="user-item">
+        <p>Jane Smith • Faculty</p>
+        <button onclick="deleteUser(this)">Delete</button>
+    </div>
+</div>
+
+<script>
+    function deleteUser(btn) {
+        const user = btn.parentElement;
+        if(confirm('Are you sure you want to delete ' + user.innerText.split('•')[0] + '?')) {
+            user.remove();
+            alert('User deleted!');
+        }
+    }
+</script>
+
+<a href="admin-dashboard.html">⬅ Back to Dashboard</a>
+
+</body>
+</html>

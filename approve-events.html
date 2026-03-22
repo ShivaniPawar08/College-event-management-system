@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Approve Events - CEMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>✅ Approve Pending Events</h1>
+
+<div id="pendingEvents">
+    <!-- Sample pending events -->
+    <div class="event-item">
+        <p>AI Hackathon • Submitted by Student A</p>
+        <button onclick="approveEvent(this)">Approve</button>
+        <button onclick="rejectEvent(this)">Reject</button>
+    </div>
+
+    <div class="event-item">
+        <p>Robotics Workshop • Submitted by Student B</p>
+        <button onclick="approveEvent(this)">Approve</button>
+        <button onclick="rejectEvent(this)">Reject</button>
+    </div>
+</div>
+
+<script>
+    function approveEvent(btn) {
+        const event = btn.parentElement;
+        alert('Event approved: ' + event.innerText.split('\n')[0]);
+        event.remove(); // Remove approved event from list
+    }
+
+    function rejectEvent(btn) {
+        const event = btn.parentElement;
+        alert('Event rejected: ' + event.innerText.split('\n')[0]);
+        event.remove(); // Remove rejected event
+    }
+</script>
+
+<a href="admin-dashboard.html">⬅ Back to Dashboard</a>
+
+</body>
+</html>

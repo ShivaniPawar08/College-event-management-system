@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Event - CEMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>👨‍🏫 Faculty</h2>
+       <ul>
+    <li><a href="faculty-dashboard.html">🏠 Dashboard</a></li>
+    <li><a href="create-event.html">➕ Create Event</a></li>
+    <li><a href="manage-events.html">📋 Manage Events</a></li>
+    <li><a href="participants.html">👥 Participants</a></li>
+    <li><a href="results.html">🏆 Results</a></li>
+    <li><a href="reports.html">📊 Reports</a></li>
+    <li><a href="index.html">🚪 Logout</a></li>
+</ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h1>➕ Create New Event</h1>
+
+        <form class="event-form">
+            <label>Event Title</label>
+            <input type="text" placeholder="Enter event title" required>
+
+            <label>Category</label>
+            <select required>
+                <option value="">Select Category</option>
+                <option>Technical</option>
+                <option>Cultural</option>
+                <option>Sports</option>
+                <option>Workshop</option>
+                <option>Seminar</option>
+            </select>
+
+            <label>Date</label>
+            <input type="date" required>
+
+            <label>Time</label>
+            <input type="time" required>
+
+            <label>Venue</label>
+            <input type="text" placeholder="Enter venue" required>
+
+            <label>Description</label>
+            <textarea placeholder="Enter event details" rows="4" required></textarea>
+
+            <label>Max Participants</label>
+            <input type="number" placeholder="Enter limit" required>
+
+            <label>Upload Poster</label>
+            <input type="file">
+
+            <button type="submit">Create Event</button>
+        </form>
+    </main>
+
+</div>
+
+</body>
+</html>
